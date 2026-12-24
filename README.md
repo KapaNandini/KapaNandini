@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Kapa Nandini! 👋
 
-<!--
-**KapaNandini/KapaNandini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics and Communication Engineering graduate | Interested in Java Full Stack Development and Software Engineering.
 
-Here are some ideas to get you started:
+## 🚀 Featured Team Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### TableTurn – Beach Shack Ordering and Kitchen Management System
+
+TableTurn is a team project developed for Sunset Shacks LLP to streamline ordering, kitchen operations, menu management, and guest tab handling across multiple beach shack outlets.
+
+**Technologies:** React, TypeScript, Node.js, PostgreSQL, Prisma, Redis, BullMQ, Socket.io.
+
+**Project Type:** Team Project
+
+**My Contribution:** Project documentation and collaborative development.
+
+🔗 **[View the TableTurn Repository](https://github.com/Anshp2910/TableTurn)**
+
+## 💻 Technical Skills
+
+- Java
+- HTML, CSS, JavaScript
+- React and TypeScript
+- Node.js
+- SQL and PostgreSQL
+- Git and GitHub
